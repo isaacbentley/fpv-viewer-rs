@@ -22,7 +22,7 @@ soapysdr = { version = "0.5.1", optional = true }
 # sibling checkout, add:
 #   [patch."https://github.com/isaacbentley/sdr-aaronia-rs.git"]
 #   sdr-aaronia-rs = { path = "../sdr-aaronia-rs" }
-sdr-aaronia-rs = { git = "https://github.com/isaacbentley/sdr-aaronia-rs.git", tag = "v0.15.0", default-features = false, features = [
+sdr-aaronia-rs = { git = "https://github.com/isaacbentley/sdr-aaronia-rs.git", tag = "v0.17.2", default-features = false, features = [
     "http",
     "file",
     "native-sdk",
